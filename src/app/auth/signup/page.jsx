@@ -15,10 +15,17 @@ const SignUpPage = () => {
       name: userData.name,
       email: userData.email,
       password: userData.password,
-      callbackURL:'/'
+      callbackURL: '/'
+
     })
     console.log('data and error', { data, error })
-    
+    if (error) {
+      alert('Error Signing Up :' + error.message)
+    }
+    if (data) {
+      alert('Sign up Successful ! Place check your email verify your acount')
+    }
+
   };
   return (
     <div>
